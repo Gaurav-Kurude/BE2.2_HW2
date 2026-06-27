@@ -61,8 +61,8 @@ async function createHotel(newHotel){
 // read all hotels from the database
 async function allHotels() {
    try{
-     const allHotel = await Hotel.find();
-     console.log(allHotel); 
+     const Hotels = await Hotel.find();
+     console.log(Hotels); 
    } catch(error){
     throw error
    }
@@ -142,9 +142,9 @@ async function hotelRating(hotelsRating){
 
 
 //  read a hotel by phone number ("+1299655890")
-async function hotelByPhoneNumber(Number){
+async function hotelByPhoneNumber(phoneNumber){
     try{
-      const hotelNumber = await Hotel.findOne({phoneNumber: Number});
+      const hotelNumber = await Hotel.findOne({phoneNumber: phoneNumber});
       console.log(hotelNumber);
     } catch(error){
         throw error
